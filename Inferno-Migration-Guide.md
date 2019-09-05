@@ -1,3 +1,1 @@
-(Work in progress ;-))
-
-Please migrate to the [Inferno testing framework](https://inferno.healthit.gov/inferno/) and this [set of tests](https://docs.google.com/spreadsheets/d/11IG80KK7cSc7sze4p7a1h5cF6X8VD1dNGcitYWk3rIo/edit#gid=0).
+To test your server for compatibility with Sync for Science, please use the [Inferno testing framework](https://inferno.healthit.gov/inferno/) and refer to this reference [set of tests](https://docs.google.com/spreadsheets/d/11IG80KK7cSc7sze4p7a1h5cF6X8VD1dNGcitYWk3rIo/edit#gid=0) for compatibility.
